@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Kast til du får sekser</h1>
+
+    <script>
+        let kast1 = Math.ceil(Math.random()*6);
+        let kast2 = Math.ceil(Math.random()*6);
+        // Så lenge du ikke fikk 2 seksere, kast begge terninger en gang til.
+        // ! betyr IKKE
+        let antallKast = 1;
+        while (!(kast1 == 6 && kast2 == 6)) {
+            document.write(`Du fikk en ${kast1}-er og en ${kast2}-er` + "<br>")
+            // Nytt kast
+            kast1 = Math.ceil(Math.random()*6);
+            kast2 = Math.ceil(Math.random()*6);
+            antallKast++;
+        }
+
+        document.write(`Hurra! Du fikk to 6-ere etter ${antallKast} kast.`);
+    </script>
+</body>
+</html>

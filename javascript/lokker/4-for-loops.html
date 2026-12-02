@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>For-løkker for terningkast</h1>
+
+    <script>
+        // 3 terningkast
+        // let kast;
+
+        // Uten løkker
+        // kast = Math.ceil(Math.random()*6);
+        // document.write(`Du fikk en ${kast}-er<br>`);
+        // kast = Math.ceil(Math.random()*6);
+        // document.write(`Du fikk en ${kast}-er<br>`);
+        // kast = Math.ceil(Math.random()*6);
+        // document.write(`Du fikk en ${kast}-er<br>`);
+
+        // Med while-løkke
+        // let antallKast = 0;
+        // while (antallKast < 3) {
+        //     kast = Math.ceil(Math.random()*6);
+        //     document.write(`Du fikk en ${kast}-er<br>`);
+        //     antallKast++;
+        // }
+
+        // Med for-løkke
+        // for (start; slutt; endring)
+        for (let antallKast = 0; antallKast < 10; antallKast++) {
+            let kast = Math.ceil(Math.random()*6);
+            let kast2 = Math.ceil(Math.random()*6);
+            document.write(`Du fikk en ${kast}-er og en ${kast2}-er.<br>`);
+        }
+
+        // Oppgave: Gjør endringer på løkka slik at du får
+        // a) 12 kast
+        // b) 100 kast
+        // c) 1 kast
+        // d) 10 kast, men kaster 2 terninger hver gang!
+
+    </script>
+</body>
+</html>

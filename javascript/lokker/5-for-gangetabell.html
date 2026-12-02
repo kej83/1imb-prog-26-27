@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Gangetabell for 6-gangen</h1>
+    <ul id="minListe">
+
+    </ul>
+    <script>
+        
+
+        let minListe = document.getElementById("minListe");
+
+
+        for(let i = 0; i < 11; i++) {
+            let gangestykke = `6 * ${i} = ${6*i}`;
+
+            let nyttListeitem = document.createElement("li");
+            nyttListeitem.textContent = gangestykke;
+            minListe.appendChild(nyttListeitem);
+        }
+        // Oppgaver:
+        // a) Endre til 4-gangen.
+        // b) La det siste stykket være 4 * 20
+        // c) Skriv ut bare annethvert stykke, 
+        // dvs. 0 * 4, 2 * 4, 4 * 4, 6 * 4 osv.
+        // Ekstra: legg til et space når tallet du ganger med er mindre enn 10, slik at = og * står rett under hverandre.
+    </script>
+</body>
+</html>

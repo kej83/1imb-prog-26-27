@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Kast til du får sekser</h1>
+
+    <script>
+        let kast = Math.ceil(Math.random()*6);
+        
+        // Så lenge du ikke fikk 6, kast en gang til.
+        // ! betyr ikke, != betyr ulik (ikke lik)
+        // Alternativt: 
+        // !(kast === 6)
+        while (kast != 6) {
+            document.write(`Du fikk en ${kast}-er` + "<br>")
+            // Nytt kast
+            kast = Math.ceil(Math.random()*6);
+        }
+
+        document.write("Hurra! Du fikk 6-er");
+    </script>
+</body>
+</html>
