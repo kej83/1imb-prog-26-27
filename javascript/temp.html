@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>while-løkke dobling</h1>
+
+
+    <script>
+        let tall = 1;
+
+        // Så lenge tall er mindre enn 1000
+        while (tall < 1000) {
+            let nyTekst = document.createElement("p"); // <p>
+            nyTekst.textContent = tall;
+            document.body.appendChild(nyTekst);
+            tall *= 2;
+        }
+
+        let nyTekst = document.createElement("p"); // <p>
+        nyTekst.textContent = "Over tusen!";
+        document.body.appendChild(nyTekst);
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Bilder</h1>
+    <div id="container">
+        
+    </div>
+
+    <script>
+        let antallBilder = 0;
+
+        while (antallBilder < 32) {
+            let bilde = document.createElement("img");
+            bilde.src = `https://picsum.photos/id/${antallBilder+1}/200/300`;
+            container.appendChild(bilde);
+            antallBilder++;
+        }
+    </script>
+</body>
+</html>
