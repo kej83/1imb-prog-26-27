@@ -1,0 +1,25 @@
+/* <div id="spillbrett">
+        <div id="spiller"></div>
+    </div> */
+h1 {
+    color:blue;
+}
+
+#spillbrett {
+    background-color: bisque;
+    width: 400px;
+    height:250px;
+    position: relative;
+    border: 1px solid black;
+    overflow: hidden;
+}
+
+/* Øvre venstre hjørne har posisjon:
+left 0 og top 0 */
+#spiller {
+    position:absolute;
+    width: 150px;
+    top:50px;
+    left: 100px;
+    transform: rotateY(180deg);
+}
